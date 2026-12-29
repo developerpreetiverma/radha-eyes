@@ -1,0 +1,7 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #0b0705; overflow: hidden; }
+canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; cursor: crosshair; }
+button { position: fixed; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); translate: -50% 0; padding: 10px 18px; border: 1px solid #ffffff26; border-radius: 99px; background: #1d110a99; color: #ffe6c4; font: 500 13px system-ui, sans-serif; cursor: pointer; }
+button:hover { background: #4a2710; }
+button:focus-visible { outline: 2px solid #f0a23c; outline-offset: 3px; }
+#fallback { position: fixed; inset: 0; margin: auto; height: fit-content; padding: 24px; text-align: center; color: #ffe6c4; font: 16px system-ui, sans-serif; }
