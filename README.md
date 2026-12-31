@@ -2,6 +2,8 @@
 
 Krishna in Radha's eyes, painted live with almost 29,000 text characters. Some of them are राधे and कृष्ण. The eyes follow your cursor and blink.
 
+Try it live: https://developerpreetiverma.github.io/radha-eyes/
+
 Made by [@commerce2coding](https://www.instagram.com/commerce2coding/) with Three.js and Vite.
 
 ## Run it
